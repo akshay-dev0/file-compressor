@@ -146,6 +146,6 @@ string huffmanDecode(HuffmanNode* root, const string& encodedString)
             currentNode = root; // Reset to root for the next character
         }
     }
-    cout << "[DEBUG]: " << "huffmanDecode()" << endl;
+    
     return decodedString;
 }

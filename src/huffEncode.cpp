@@ -175,7 +175,8 @@ void calculate_ReductionRate(fileInfo_t *arg_FileInfo)
 
 void display_Info(const fileInfo_t arg_FileInfo)
 {
-    cout << "Original Lenght:\t" << arg_FileInfo.originalLen << " Bytes" << endl;
-    cout << "Encoded Lenght:\t\t" << arg_FileInfo.encodedLen << " Bytes" << endl;
-    cout << "Reduction Rate:\t\t" << fixed << setprecision(2) << arg_FileInfo.reductionRate << "%" << endl;
+    cout << "--- Compression done ---" << endl;
+    cout << "Original file lenght:    " << arg_FileInfo.originalLen << " Bytes" << endl;
+    cout << "Compresses file lenght:  " << arg_FileInfo.encodedLen << " Bytes" << endl;
+    cout << "Reduction rate:          " << fixed << setprecision(2) << arg_FileInfo.reductionRate << "%" << endl;
 }

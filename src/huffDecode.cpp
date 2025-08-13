@@ -25,7 +25,7 @@ int main(int argc, char *argv[])
     const string t_output_FileName = argv[2];
 
     decodeFile(t_input_FileName, t_output_FileName);
-
+    cout << "Uncompressed to " << t_output_FileName << endl;
 
     return 0;
 }
@@ -64,5 +64,4 @@ void decodeFile(const string& t_input_FileName, const string& outputFilename)
 
     // Free the Huffman tree
     freeHuffmanTree(root); // Implement this function to free the tree
-    cout << "Decoded string written to " << outputFilename << endl;
 }
